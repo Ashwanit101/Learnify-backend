@@ -23,12 +23,12 @@ app.use(express.json());
 app.use(cookieParser());
 app.use(
   cors({
-    origin: "https://learnify-frontend-xi-sand.vercel.app",
+    origin: "https://learnify-frontend-git-main-ashwani01t-6070s-projects.vercel.app",
     credentials: true,
   })
 );
 app.options("*", cors({
-  origin: "https://learnify-frontend-xi-sand.vercel.app",
+  origin: "https://learnify-frontend-git-main-ashwani01t-6070s-projects.vercel.app",
   credentials: true,
 }));
 
